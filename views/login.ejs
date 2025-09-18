@@ -1,0 +1,9 @@
+<%- include('partials/header') %>
+<h2>Login</h2>
+<form action="/auth/login" method="POST" class="form">
+  <label>Username</label><input name="username" required>
+  <label>Password</label><input name="password" type="password" required>
+  <button type="submit">Login</button>
+</form>
+<p><a href="/auth/forgot">Forgot password?</a></p>
+<%- include('partials/footer') %>

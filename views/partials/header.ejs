@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title><%= typeof title !== 'undefined' ? title + ' - MyStore' : 'MyStore' %></title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="container">
+    <h1 class="brand"><a href="/">MyStore</a></h1>
+    <nav class="menu">
+      <a href="/">Home</a>
+      <a href="/products">Products</a>
+      <a href="/suppliers">Suppliers</a>
+      <% if (!currentUser) { %>
+        <a href="/auth/login">Login</a>
+        <a href="/auth/register">Register</a>
+      <% } else { %>
+        <span class="muted">Hello, <%= currentUser.username %></span>
+        <a href="/auth/logout">Logout</a>
+      <% } %>
+    </nav>
+  </div>
+</header>
+<main class="container">
